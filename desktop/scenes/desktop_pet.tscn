@@ -1,0 +1,19 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/pet/desktop_pet.gd" id="1_pet"]
+[ext_resource type="Script" path="res://scripts/ui/pet_window.gd" id="2_ui"]
+
+[node name="DesktopPet" type="Node2D"]
+script = ExtResource("1_pet")
+
+[node name="PetBody" type="Node2D" parent="."]
+
+[node name="StateTimer" type="Timer" parent="."]
+one_shot = true
+
+[node name="ChatUI" type="CanvasLayer" parent="."]
+layer = 10
+
+[node name="Panel" type="PanelContainer" parent="ChatUI"]
+visible = false
+script = ExtResource("2_ui")

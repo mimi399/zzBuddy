@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256">
+  <title>zzBuddy · 小布</title>
+  <defs>
+    <linearGradient id="fur" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#FFB243"/>
+      <stop offset=".46" stop-color="#FF7626"/>
+      <stop offset="1" stop-color="#EE4122"/>
+    </linearGradient>
+    <linearGradient id="cream" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#FFFDF0"/>
+      <stop offset=".74" stop-color="#FFF4D8"/>
+      <stop offset="1" stop-color="#FFDBA9"/>
+    </linearGradient>
+    <linearGradient id="scarf" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#6BFFE0"/>
+      <stop offset=".62" stop-color="#18CBAF"/>
+      <stop offset="1" stop-color="#089684"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 青绿领巾 -->
+  <g stroke="#482328" stroke-width="9" stroke-linejoin="round">
+    <path fill="url(#scarf)" d="M164 211 Q197 188 228 204 Q222 239 178 234Z"/>
+    <path fill="url(#scarf)" d="M65 191 Q52 203 60 217 Q68 230 116 245 Q128 249 140 245 Q185 230 194 217 Q204 204 191 191Z"/>
+  </g>
+  <path fill="none" stroke="#90FFE0" stroke-linecap="round" stroke-width="5"
+        d="M76 214 Q101 228 123 232 M208 213 L216 211"/>
+
+  <!-- 双耳、额头与两侧的蓬松短毛 -->
+  <path fill="url(#fur)" d="M32 102
+    C19 81 17 32 28 14 Q34 5 46 12 Q73 26 90 51
+    Q102 47 113 47 Q108 40 109 35 Q126 35 139 46 Q149 40 156 42 L154 49 L166 51
+    Q183 26 210 12 Q222 5 228 14 C239 32 237 81 224 102
+    Q234 111 244 132 Q247 140 232 143 L243 156 Q248 163 233 172
+    C204 192 171 210 128 210 C85 210 52 192 23 172
+    Q8 163 13 156 L24 143 Q9 140 12 132 Q22 111 32 102Z"/>
+  <g fill="#7D3430">
+    <path d="M39 89 Q28 52 38 29 Q57 38 75 62 Q54 73 39 89Z"/>
+    <path d="M217 89 Q228 52 218 29 Q199 38 181 62 Q202 73 217 89Z"/>
+  </g>
+  <g fill="#FF967B">
+    <path d="M41 86 Q36 67 41 48 Q52 53 67 69Z"/>
+    <path d="M215 86 Q220 67 215 48 Q204 53 189 69Z"/>
+  </g>
+  <g fill="#FFBF64">
+    <path d="M32 102 Q71 54 114 48 Q66 48 32 102Z"/>
+    <path d="M224 102 Q185 54 154 49 Q190 49 224 102Z"/>
+  </g>
+  <path fill="none" stroke="#FFE6A0" stroke-width="6" stroke-linecap="round"
+        d="M33 39 L36 24 M52 28 Q59 33 64 39 M211 25 L218 21"/>
+
+  <!-- 奶油色脸颊 -->
+  <path fill="url(#cream)" d="M15 157
+    Q35 149 43 124 C54 96 84 91 105 121 Q120 145 128 145
+    Q136 145 151 121 C172 91 202 96 213 124 Q221 149 241 157
+    Q249 163 233 172 C204 192 171 210 128 210 C85 210 52 192 23 172 Q7 163 15 157Z"/>
+  <g fill="#FFA087">
+    <ellipse cx="52" cy="157" rx="15" ry="8"/>
+    <ellipse cx="204" cy="157" rx="15" ry="8"/>
+  </g>
+  <g fill="none" stroke="#FFE9AE" stroke-width="9" stroke-linecap="round">
+    <path d="M68 91 Q76 85 86 87"/>
+    <path d="M188 91 Q180 85 170 87"/>
+  </g>
+
+  <!-- 大眼与笑脸 -->
+  <g fill="#402026">
+    <ellipse cx="79" cy="132" rx="17" ry="22"/>
+    <ellipse cx="177" cy="132" rx="17" ry="22"/>
+    <path d="M115 149 C115 140 141 140 141 149 Q141 156 131 161 Q128 163 125 161 Q115 156 115 149Z"/>
+    <path d="M103 166 Q111 171 128 167 Q145 171 153 166 Q150 192 128 192 Q106 192 103 166Z"/>
+  </g>
+  <g fill="#FFFDF4">
+    <circle cx="74" cy="124" r="6.4"/>
+    <circle cx="172" cy="124" r="6.4"/>
+    <circle cx="85" cy="138" r="3"/>
+    <circle cx="183" cy="138" r="3"/>
+  </g>
+  <ellipse cx="124" cy="148" rx="4" ry="2" fill="#9C6554"/>
+  <path fill="#FF857F" d="M114 180 Q128 172 142 180 Q128 195 114 180Z"/>
+  <path fill="none" stroke="#402026" stroke-width="6" stroke-linecap="round"
+        d="M100 163 Q108 173 128 168 Q148 173 156 163"/>
+
+  <path fill="none" stroke="#482328" stroke-linejoin="round" stroke-width="9" d="M32 102
+    C19 81 17 32 28 14 Q34 5 46 12 Q73 26 90 51
+    Q102 47 113 47 Q108 40 109 35 Q126 35 139 46 Q149 40 156 42 L154 49 L166 51
+    Q183 26 210 12 Q222 5 228 14 C239 32 237 81 224 102
+    Q234 111 244 132 Q247 140 232 143 L243 156 Q248 163 233 172
+    C204 192 171 210 128 210 C85 210 52 192 23 172
+    Q8 163 13 156 L24 143 Q9 140 12 132 Q22 111 32 102Z"/>
+</svg>

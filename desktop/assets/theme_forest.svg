@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="792" height="192" viewBox="0 0 396 96">
+  <defs>
+    <linearGradient id="sky" x1="5%" y1="45%" x2="100%" y2="0%">
+      <stop stop-color="#f1fcf2"/><stop offset=".44" stop-color="#e4f9ee"/><stop offset=".68" stop-color="#d3f5e4"/><stop offset="1" stop-color="#a7e1d6"/>
+    </linearGradient>
+    <radialGradient id="mist">
+      <stop stop-color="#fffacc"/><stop offset=".5" stop-color="#fffbd7" stop-opacity=".65"/><stop offset="1" stop-color="#fffbd7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lawn" x1="10%" y1="0%" x2="100%" y2="20%">
+      <stop stop-color="#e4f8e8"/><stop offset=".6" stop-color="#bfdc96"/><stop offset="1" stop-color="#8ec378"/>
+    </linearGradient>
+    <linearGradient id="stream" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop stop-color="#fff7be"/><stop offset=".35" stop-color="#b9e8dd"/><stop offset="1" stop-color="#5abdbc"/>
+    </linearGradient>
+    <linearGradient id="canvas" x1="60%" y1="12%" x2="55%" y2="100%">
+      <stop stop-color="#ffdf72"/><stop offset=".72" stop-color="#ffaf49"/><stop offset="1" stop-color="#ee8545"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 22Q0 0 22 0H374Q396 0 396 22V96H0Z" fill="url(#sky)"/>
+  <circle cx="245" cy="45" r="47" fill="url(#mist)"/>
+  <path d="M247 0H260L222 52L218 46ZM268 0H273L243 43L241 39Z" fill="#fffee2" opacity=".28"/>
+  <circle cx="246" cy="37" r="13" fill="#fffce1"/>
+  <path d="M187 66Q216 34 253 51Q274 36 301 38Q353 18 396 31V78H187Z" fill="#c2e5cc"/>
+  <path d="M184 66Q213 46 242 53Q267 64 276 56Q305 39 325 46Q371 24 396 43V80H184Z" fill="#95cdb8"/>
+  <path d="M231 62L241 49L237 50L245 37L253 49L249 49L259 62ZM255 62L269 42L264 44L274 27L284 44L280 42L294 62ZM273 63L289 46L284 46L297 22L308 45L304 44L320 63ZM310 61L328 31L324 33L335 15L348 32L343 32L362 62Z" fill="#83c4b3"/>
+  <path d="M193 71Q228 48 267 62Q295 60 314 53Q359 57 396 43V73Z" fill="#72b7a0"/>
+  <path d="M213 57Q241 50 260 56H277Q267 60 249 59Z" fill="#e6f5d6" opacity=".77"/>
+  <path d="M190 76Q219 61 263 63Q286 66 319 58L396 54V96H190Z" fill="#549986"/>
+  <path d="M118 96Q151 83 196 80Q225 67 255 64Q293 68 334 59Q364 56 396 66V96Z" fill="url(#lawn)"/>
+  <!-- The creek winds from the clearing into the foreground. -->
+  <path d="M237 65Q298 63 258 71C232 76 306 77 280 85Q257 92 264 96H218C218 90 235 85 255 82C279 79 210 76 249 69Q266 66 237 65Z" fill="#549d8a"/>
+  <path d="M235 65Q289 64 257 70C223 77 304 76 275 84Q250 90 258 96H223C226 89 241 86 258 83C284 78 210 76 248 69Q264 66 235 65Z" fill="url(#stream)"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M250 71h7m-14 3h8m11 4h11m-4 3h8m-35 9h5m-15 2h9" stroke="#fffce5" stroke-width="1.6"/>
+    <path d="M238 12l3 3 5-4m7 9 2 2 4-3" fill="none" stroke="#538977" stroke-width="1.6"/>
+    <!-- Layered firs along both banks. -->
+    <path d="M217 67V40m18 26V49m52 22V49m63 25V42" stroke="#80553e" stroke-width="3.5"/>
+    <path d="M217 17L206 38L211 37L201 51L207 50L195 64Q217 68 238 63L227 50L232 51L223 37L227 38Z" fill="#488f7f"/>
+    <path d="M217 17L206 38L211 37L201 51L207 50L195 64L210 60L217 51L211 52L218 42L214 43L219 30Z" fill="#78bb83"/>
+    <path d="M235 35L226 50L230 50L221 62Q231 65 248 63L240 50L243 51ZM288 34L278 51L282 50L270 65Q285 69 305 65L294 50L298 51ZM350 26L339 44L344 43L332 57L338 56L326 69Q343 73 371 68L361 55L366 56L355 43L359 44Z" fill="#438e72"/>
+    <path d="M197 82V56m179 30V41" stroke="#80553e" stroke-width="4"/>
+    <path d="M197 41L186 60L191 59L181 75Q195 79 213 75L203 59L208 60Z" fill="#4eae88"/>
+    <path d="M375 17Q372 30 361 42L366 41Q364 47 354 55L361 54Q357 63 347 69Q368 75 396 70V64L388 54L394 55L383 41L388 42Z" fill="#25685e"/>
+    <path d="M375 17Q372 30 361 42L366 41Q364 47 354 55L361 54Q357 63 347 69L364 66L375 56L366 57L377 44L372 45L377 33Z" fill="#409778"/>
+    <path d="M374 29L369 38M366 46L362 51M358 63L362 59M194 58L196 52" fill="none" stroke="#83c17e" stroke-width="2"/>
+    <!-- A golden tent with an open flap and a hanging lantern. -->
+    <ellipse cx="314" cy="80" rx="44" ry="4.8" fill="#6faa71"/>
+    <path d="M291 53L269 79M338 57L357 80" fill="none" stroke="#fff7cb" stroke-width="1.3"/>
+    <path d="M268 77L270 81M358 77L356 81" stroke="#6b5442" stroke-width="2.4"/>
+    <path d="M276 80Q282 44 305 44H319Q341 44 347 78Q324 82 276 80Z" fill="url(#canvas)" stroke="#a75a39" stroke-width="1.7"/>
+    <path d="M304 45Q325 43 333 78L324 80Q319 53 304 45Z" fill="#f58b36"/>
+    <path d="M276 80Q282 45 302 45Q317 46 324 80Z" fill="#ffe58a" stroke="#aa603e" stroke-width="1.8"/>
+    <path d="M284 79Q289 54 301 54Q310 55 316 79Z" fill="#38645c" stroke="#9e593e" stroke-width="1.6"/>
+    <path d="M300 55Q298 66 287 73L284 79L288 79Q298 69 302 55Z" fill="#e98040"/>
+    <path d="M301 54Q311 55 316 79L308 75Q310 62 301 54Z" fill="#ffad45"/>
+    <path d="M307 45Q329 42 337 58" fill="none" stroke="#fff6ae" stroke-width="1.8"/>
+    <path d="M282 71Q286 54 298 49" fill="none" stroke="#fff9c7" stroke-width="2.6"/>
+    <path d="M276 80H324L347 78" fill="none" stroke="#874e3a" stroke-width="3"/>
+    <path d="M357 66V49Q357 46 354 46H348V51" stroke="#754839" stroke-width="2.2" fill="none"/>
+    <circle cx="348" cy="57" r="10" fill="#fff28b" opacity=".28"/>
+    <path d="M344 53H352V61H344Z" fill="#fff39b" stroke="#844f37" stroke-width="1.6"/>
+    <path d="M344 52L348 49L352 52ZM344 61H352" fill="#944932" stroke="#844f37" stroke-width="1.8"/>
+    <!-- Ferns, creek stones and fly agarics. -->
+    <path d="M145 96Q154 87 168 91Q173 82 183 83Q194 73 201 80Q214 72 223 85Q231 86 232 90L219 96Z" fill="#72b885"/>
+    <path d="M159 96Q165 88 176 90Q186 76 201 90Q218 84 225 96ZM276 96Q290 85 304 88Q314 82 324 86Q334 78 347 84Q353 71 370 76Q385 65 396 72V96Z" fill="#3b8a6c"/>
+    <path d="M308 96Q324 85 338 93Q348 83 362 90Q376 77 396 80V96Z" fill="#206959"/>
+    <path d="M215 81Q219 72 226 75Q234 75 234 83Z M249 93Q254 86 262 87Q269 86 273 94Z" fill="#6d9185"/>
+    <path d="M218 78Q224 70 231 78ZM253 90Q261 83 268 90Z" fill="#a9bfb0"/>
+    <path d="M343 91L344 78H351L353 90Q348 93 343 91M362 88L363 79H368L369 88Z" fill="#ffefc3"/>
+    <path d="M335 79C336 66 357 65 359 79Q357 83 335 79Z" fill="#f16745" stroke="#aa4836" stroke-width="1.2"/>
+    <path d="M357 81Q363 68 373 79Q373 82 357 81" fill="#ffc35c" stroke="#c37a35" stroke-width="1.3"/>
+    <path d="M342 75h.1m5-3h.1m5 4h.1m12 1h.1" stroke="#fff8df" stroke-width="3"/>
+    <path d="M176 91l-4-4m10 4 1-6m19 8-1-5m6 6 3-5m116 5-2-5m55 0 4-7m-10 11-2-5" stroke="#a3d674" stroke-width="2"/>
+    <path d="M217 86h.1m-26 3h.1m40-21h.1m76 23h.1m12-4h.1m64 0h.1m-26 5h.1" stroke="#fff6b7" stroke-width="3.6"/>
+    <path d="M186 38v6m-3-3h6m67-11v6m-3-3h6m8 19v4m-2-2h4m60 3v4m-2-2h4" stroke="#fffde1" stroke-width="1.8"/>
+    <path d="M10 88q2-9 11-9q-2 8-11 9M164 17q8-6 13 0q-8 3-13 0M176 71q-1-8 5-10q1 7-5 10" fill="#b5e4c6"/>
+  </g>
+</svg>

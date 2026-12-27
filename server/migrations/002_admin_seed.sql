@@ -1,0 +1,2 @@
+-- Reserved for migration compatibility. Create an administrator explicitly
+-- with ADMIN_PASSWORD and go run ./cmd/seed after applying the schema.

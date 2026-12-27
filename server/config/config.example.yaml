@@ -1,0 +1,56 @@
+# zzBuddy Server Configuration Example
+# Copy this file to config.yaml and update values
+
+server:
+  port: "${SERVER_PORT:3001}"
+  read_timeout: 15
+  write_timeout: 75
+
+database:
+  host: "${DB_HOST:localhost}"
+  port: ${DB_PORT:5432}
+  user: "${DB_USER:zzbuddy}"
+  password: "${DB_PASSWORD}"
+  dbname: "${DB_NAME:zzbuddy}"
+  sslmode: "${DB_SSLMODE:disable}"
+
+redis:
+  host: "${REDIS_HOST:localhost}"
+  port: ${REDIS_PORT:6379}
+  password: "${REDIS_PASSWORD}"
+  db: 0
+
+jwt:
+  secret: "${JWT_SECRET}"
+  expire_time: 168  # 7 days in hours
+
+llm:
+  default_provider: "ollama"
+
+  providers:
+    ollama:
+      enabled: true
+      base_url: "${OLLAMA_BASE_URL:http://localhost:11434}"
+      default_model: "qwen2.5:7b"
+      timeout: 30
+
+    openai:
+      enabled: ${OPENAI_ENABLED:false}
+      base_url: "https://api.openai.com/v1"
+      api_key: "${OPENAI_API_KEY}"
+      default_model: "gpt-4o-mini"
+      timeout: 30
+
+    claude:
+      enabled: ${ANTHROPIC_ENABLED:false}
+      base_url: "https://api.anthropic.com/v1"
+      api_key: "${ANTHROPIC_API_KEY}"
+      default_model: "claude-3-5-sonnet-20241022"
+      timeout: 60
+
+    deepseek:
+      enabled: ${DEEPSEEK_ENABLED:false}
+      base_url: "https://api.deepseek.com/v1"
+      api_key: "${DEEPSEEK_API_KEY}"
+      default_model: "deepseek-chat"
+      timeout: 30

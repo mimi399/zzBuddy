@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="792" height="192" viewBox="0 0 396 96">
+  <title>灯火长街</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2=".95" y2=".4">
+      <stop stop-color="#32182f"/><stop offset=".48" stop-color="#491e39"/><stop offset="1" stop-color="#68213b"/>
+    </linearGradient>
+    <radialGradient id="dusk" cx=".68" cy=".85" r=".68">
+      <stop stop-color="#ff9e56"/><stop offset=".48" stop-color="#ef5652" stop-opacity=".94"/><stop offset="1" stop-color="#812047" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#ffda55" stop-opacity=".94"/><stop offset="1" stop-color="#ff7028" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="river" x1="0" y1=".3" x2="1" y2="0">
+      <stop stop-color="#35162e" stop-opacity="0"/><stop offset=".4" stop-color="#371833"/><stop offset=".68" stop-color="#823048"/><stop offset="1" stop-color="#411735"/>
+    </linearGradient>
+    <linearGradient id="silk" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#fe443b"/><stop offset=".6" stop-color="#ff802b"/><stop offset="1" stop-color="#ffc151"/>
+    </linearGradient>
+  </defs>
+
+  <path fill="url(#sky)" d="M0 22Q0 0 22 0H374Q396 0 396 22V96H0Z"/>
+  <path fill="url(#dusk)" d="M146 0H374Q396 0 396 22V84H146Z"/>
+
+  <path fill="#ffb16d" opacity=".19" d="M255 48q2-4 11-4 5-6 16-4 2-2 7 2 8-1 12 3h-32Z M199 60q4-4 13-4 8-7 20-1l9 2Z"/>
+  <!-- 烟花与远处的天灯 -->
+  <g fill="none" stroke-linecap="round">
+    <path stroke="#e57b75" stroke-width="1.4" d="M218 25q-1-6-7-10m11 10q1-7 4-9m-1 11 6-6m-2 10q5-2 9-1m-12 4q8 1 9 6m-12-3q4 3 4 8m-8-7q-3 3-3 9m-1-13q-6 1-9 7m9-11q-8-2-12 0"/>
+    <path stroke="#ffae77" stroke-width="1.8" d="M221 24q-1-7 1-11m4 12q6-7 9-7m-6 10q5-4 10-3m-8 9q4-1 7 2m-11 2q5 3 5 7m-11-4v5m-7-8q-3 4-3 7m0-12q-5 0-8 3m9-8q-6-4-10-3m14-1q-7-6-10-5"/>
+    <path stroke="#ffdf84" stroke-width="2.5" d="M221 31h.2m-9-16h.1m22 5h.1M200 38h.1m2-12h.1m25-15h.1m13 13h.1m-2 18h.1M254 31h.2m23 14h.2"/>
+    <path stroke="#ff9480" stroke-width="1.5" d="M192 27h.1m6-14h.1m38 2h.1m7 21h.1m-18 14h.1m-17-1h.1m46-39h.1m20 19h.1m14-9h.1m-28 31h.1"/>
+  </g>
+  <path fill="#ffe6a1" d="M248 14q0 5 5 5-5 0-5 5 0-5-5-5 5 0 5-5M196 46q0 4 4 4-4 0-4 4 0-4-4-4 4 0 4-4"/>
+  <circle cx="265" cy="21" r="14" fill="url(#glow)"/>
+  <path d="M259 17q5-5 11-2l-1 10-6 1Z" fill="url(#silk)"/>
+  <path d="m263 25 6-1v2l-5 1Z" fill="#ffeda4"/>
+  <path d="M242 44q3-3 6-1l-1 6h-3Z" fill="#ffb34d"/>
+
+  <!-- 层山、水岸与拱桥 -->
+  <path fill="#af4151" d="M177 78q12-10 19-11 5 0 15-5 12-8 20-4 18-13 34-4 14-8 21-8 15-1 40 10 30-16 70-10v33H180Z"/>
+  <path fill="#642241" d="M162 82q12-2 20-6t14-4q10-6 17-6 10 1 23-2 22-9 35-2 46-9 74 1 27-9 51-4v22H180Z"/>
+  <path fill="#70223d" d="M185 79h8v-7h-3l8-5h7l5 5h-2v7Z"/>
+  <path stroke="#e87856" stroke-width="2.3" d="M197 73v3m5-3v3"/>
+  <path fill="url(#river)" d="M86 92q57-11 116-13h194v17H86Z"/>
+  <path fill="#401730" d="M190 82q42-34 85-4v4h-25q-15-21-35 0Z"/>
+  <path fill="none" stroke="#e9845b" stroke-width="2" d="M199 75q34-23 68-3m-57-4v-5m13 1v-6m12 5v-6m12 7v-5"/>
+  <path fill="none" stroke="#ffe08c" stroke-width="3" stroke-linecap="round" d="M210 63h.1m13-5h.1m12-1h.1m12 2h.1"/>
+  <path fill="none" stroke="#bb5650" stroke-width="1.6" d="M214 82q18-23 37-1"/>
+  <path fill="#44162e" d="M250 80h146v4H250Z"/>
+
+  <!-- 沿岸小铺 -->
+  <path fill="#9c3040" d="M259 62h35v17h-35zM324 59h46v20h-46z"/>
+  <path fill="#ffb74a" d="M264 68h8v9h-8zM276 68h8v9h-8zM337 64h14v12h-14z"/>
+  <path fill="none" stroke="#a23a3b" stroke-width="1.5" d="M268 68v9m12-9v9m64-14v12m-8-8h16"/>
+  <path fill="#50162d" d="M251 59q10 4 17-5l15-1 13 10h-39Z M325 54q9 5 13-3h17q6 7 15 3l-6 8h-31Z"/>
+  <path fill="none" stroke="#f78454" stroke-width="2" d="M255 64h36m41-3h34"/>
+  <path fill="#ff6b32" d="M256 66q5 0 5 4t-5 4q-4 0-4-4t4-4"/>
+  <circle cx="256.5" cy="70.5" r="2.4" fill="#ffd779"/>
+
+  <!-- 重檐小楼 -->
+  <path fill="#7e2032" d="M286 58h46v21h-46zM295 48h28v12h-28z"/>
+  <path fill="#ffe188" d="M299 51h20v7h-20zM296 65h26v12h-26z"/>
+  <path stroke="#ac3a37" stroke-width="2" d="M304 50v7m5-7v7m5-7v7m-6 9v12m-6-12v12m13-12v12m-20-8h28"/>
+  <path fill="#3e172d" d="M286 44q10 5 20-4h6q10 9 20 4-4 9-11 8h-24q-7 1-11-8M277 55q11 5 18 0h28q7 5 18 0-3 8-11 8h-42q-8 0-11-8"/>
+  <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path stroke="#a03842" stroke-width="1.1" d="m301 47 4-3m4 3v-3m4 0 4 3m-23 12h30"/>
+    <path stroke="#f69952" stroke-width="1.8" d="M289 49q3 2 7 2h26q4 0 7-2m-48 11q3 2 7 2h42q4 0 7-2"/>
+    <path stroke="#ff9a39" stroke-width="3" d="M289 65v4m40-4v4"/>
+    <path stroke="#ffdf75" stroke-width="1.6" d="M288 68h2m38 0h2M286 78h46"/>
+  </g>
+  <path fill="#49162d" d="M253 78h122v3H253Z"/>
+
+  <!-- 水中碎金 -->
+  <g fill="none" stroke-linecap="round">
+    <path stroke="#65203d" stroke-width="1.6" d="M139 91h18m6-2h10m-3 5h9m6-9h11m-7 6h8"/>
+    <path stroke="#bd4551" stroke-width="2.8" d="M202 85h11m26 4h13m7-4h16m-7 8h4m16-9h38m-24 8h16m18-3h14m13 4h13"/>
+    <path stroke="#f67743" stroke-width="2.4" d="M228 82h8m17 6h12m10-2h5m10 2h24m-17 6h11m20-9h16m17 2h10m11 4h6"/>
+    <path stroke="#ffd679" stroke-width="1.8" d="M211 85h8m5 3h5m28-4h5m6 6h6m23-6h18m-12 5h7m14 2h3m12-3h3m15 1h10m-4 5h4m15-10h6"/>
+  </g>
+
+  <!-- 近景两盏红灯笼 -->
+  <path fill="none" stroke="#46152c" stroke-width="2" d="M342 39q26 14 54-10m-31 13v9m21-14v8"/>
+  <ellipse cx="365" cy="62" rx="26" ry="23" fill="url(#glow)"/>
+  <g fill="#652034" stroke="#ffba4a" stroke-width="1.4">
+    <path d="M359 49h12v5h-12zM360 71h10v5h-10z"/>
+    <path d="M383 43h6v4h-6zM383 58h6v3h-6z"/>
+  </g>
+  <g fill="url(#silk)" stroke="#a12135" stroke-width="2">
+    <rect x="351" y="52" width="28" height="21" rx="10"/>
+    <rect x="378" y="45" width="16" height="14" rx="6"/>
+  </g>
+  <g fill="none" stroke-linecap="round">
+    <path stroke="#ffda6d" stroke-width="1.4" d="M361 54q-7 8 0 17m8-17q7 8 0 17m15-24q-4 5 0 10m4-10q4 5 0 10"/>
+    <path stroke="#ed4632" stroke-width="3.5" d="M365 77v6m21-22v4"/>
+    <path stroke="#ffda6d" stroke-width="2.6" d="M365 77h.1M386 62h.1"/>
+  </g>
+  <path fill="#ffec8b" d="M365 57q1 4 4 5-3 1-4 5-1-4-4-5 3-1 4-5"/>
+</svg>

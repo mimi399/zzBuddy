@@ -1,0 +1,164 @@
+# ==================== Godot 4 (desktop/) ====================
+# Auto-generated cache folder
+.godot/
+
+# Imported asset cache
+*.import
+# Desktop SVGs need mipmap import settings at small display sizes.
+!desktop/icon.svg.import
+!desktop/assets/meadow.svg.import
+!desktop/assets/savings.svg.import
+!desktop/assets/theme_*.svg.import
+
+# Build outputs
+desktop/build/
+desktop/exports/
+*.pck
+*.x86_64
+*.x86
+*.apk
+*.aab
+*.ipa
+
+# ==================== Go ====================
+# Binaries
+*.exe
+*.exe~
+*.dll
+!desktop/native/windows/buddy_tray.dll
+*.so
+*.dylib
+server/server
+server/uploads/
+server/**/*.exe
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool
+*.out
+coverage.txt
+
+# Go workspace file
+go.work
+go.work.sum
+
+# Dependency directories
+vendor/
+
+# ==================== Node.js / Next.js ====================
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# Build outputs
+.next/
+out/
+build/
+dist/
+
+# Cache
+.cache/
+.turbo/
+.eslintcache
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Vercel
+.vercel
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# ==================== Environment & Secrets ====================
+.env
+.env.*
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+!.env.example
+
+# Config files with secrets
+**/config/config.yaml
+!**/config/config.example.yaml
+
+# ==================== IDE & Editors ====================
+# VSCode
+.vscode/
+*.code-workspace
+
+# JetBrains IDEs
+.idea/
+*.iml
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# ==================== OS Generated ====================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# ==================== Misc ====================
+# Log files
+*.log
+logs/
+# Next.js admin logs route is source code, not log output
+!server/web/src/app/admin/logs/
+!server/web/src/app/admin/logs/**
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# Archive files
+*.7z
+*.rar
+*.tar.gz
+*.tgz
+*.zip
+
+# SSL/TLS certificates
+*.pem
+*.key
+*.crt
+*.p12
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Debug files
+__debug_bin*

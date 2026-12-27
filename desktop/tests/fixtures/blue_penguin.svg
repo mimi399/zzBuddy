@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="blue" x1=".36" y1="0" x2=".56" y2="1">
+      <stop stop-color="#bcf0ff"/><stop offset=".42" stop-color="#89ccff"/><stop offset="1" stop-color="#5d94ed"/>
+    </linearGradient>
+    <linearGradient id="down" x1="0" y1=".3" x2=".14" y2="1">
+      <stop stop-color="#fffef3"/><stop offset=".72" stop-color="#fff9ea"/><stop offset="1" stop-color="#d5ebf9"/>
+    </linearGradient>
+    <linearGradient id="yellow" x1=".45" y1="0" x2=".55" y2="1">
+      <stop stop-color="#fff373"/><stop offset=".58" stop-color="#ffce2b"/><stop offset="1" stop-color="#ff9921"/>
+    </linearGradient>
+    <linearGradient id="orange" x1=".4" y1="0" x2=".6" y2="1">
+      <stop stop-color="#ffdb50"/><stop offset=".68" stop-color="#ff932c"/><stop offset="1" stop-color="#ff6526"/>
+    </linearGradient>
+    <linearGradient id="pupil" x1="0" y1=".4" x2="0" y2="1">
+      <stop stop-color="#28233f"/><stop offset="1" stop-color="#544572"/>
+    </linearGradient>
+  </defs>
+
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <!-- 双脚与扬起的鳍 -->
+    <g stroke="#2e3050" stroke-width="7">
+      <path fill="url(#orange)" d="M110 222q4 16-10 19-29 5-43-2-9-7 2-17 8-8 22-8Z"/>
+      <path fill="url(#orange)" d="M137 223q-3 16 12 18 27 4 42-3 7-7-4-16-10-9-25-8Z"/>
+      <path fill="url(#blue)" d="M169 148c29-4 45-25 59-50 8-14 18-9 19 6 2 39-21 68-63 72Z"/>
+    </g>
+    <path fill="none" stroke="#e0faff" stroke-width="5" d="M222 125q8-10 12-21"/>
+    <path fill="none" stroke="#ffe495" stroke-width="4" d="M64 231q2-4 7-4m110 1 3 3"/>
+
+    <!-- 圆肚与另一只鳍 -->
+    <path fill="url(#blue)" stroke="#2e3050" stroke-width="7"
+          d="M59 135Q22 186 55 215q17 16 66 16 78 0 78-48 0-29-26-49Z"/>
+    <path fill="url(#down)" d="M60 197q4-42 61-40 51 0 58 38 5 30-60 30-61 0-59-28Z"/>
+    <path fill="#f8cc84" opacity=".5" d="M64 174q48 23 98 11l18-16-106-14Z"/>
+    <path fill="url(#blue)" stroke="#2e3050" stroke-width="7"
+          d="M50 145c-29 9-44 45-39 56 7 15 38-5 50-24q11-16 0-24Z"/>
+    <path fill="none" stroke="#dbf6ff" stroke-width="5" d="M22 190q4-11 12-17"/>
+
+    <!-- 暖黄色围巾 -->
+    <path fill="url(#yellow)" stroke="#2e3050" stroke-width="7"
+          d="M140 164q8 33 42 55 8 5 14 0l16-16q5-7-3-11-29-13-39-40Z"/>
+    <path fill="#ed8421" d="M152 176q12 6 28 6l-15-19Z"/>
+    <path fill="none" stroke="#fff4ad" stroke-width="6" d="M172 205q10-5 18-16"/>
+    <path fill="url(#yellow)" stroke="#2e3050" stroke-width="7"
+          d="M51 134q-12 10-7 23c10 27 135 31 149-4q5-13-10-23Z"/>
+    <path fill="none" stroke="#fff7ae" stroke-width="4.5" d="M57 157q27 11 53 11m58-11 10-5"/>
+
+    <!-- 微微歪头的小企鹅 -->
+    <g transform="rotate(-5 117 96)">
+      <path fill="url(#blue)" stroke="#2e3050" stroke-width="7"
+            d="M95 28Q79 6 101 13q11 2 18 12 11-17 25-12 7 3-4 16c43 8 67 40 67 79 0 38-38 50-90 50S27 146 27 108c0-39 24-71 68-80Z"/>
+      <path fill="none" stroke="#def9ff" stroke-width="7" d="M49 77q9-22 33-31m11-3 4-1"/>
+      <path fill="url(#down)" d="M44 113c0-25 15-51 40-51 18 0 24 16 33 16s15-16 33-16c25 0 40 26 40 51 0 31-38 39-73 39s-73-8-73-39Z"/>
+
+      <!-- 腮红与亮眼睛 -->
+      <g fill="#ffa09a">
+        <ellipse cx="61" cy="118" rx="12" ry="7"/>
+        <ellipse cx="173" cy="118" rx="12" ry="7"/>
+      </g>
+      <g fill="url(#pupil)">
+        <ellipse cx="81" cy="100" rx="14.5" ry="18"/>
+        <ellipse cx="153" cy="100" rx="14.5" ry="18"/>
+      </g>
+      <g fill="#ffdfdb">
+        <ellipse cx="58" cy="117" rx="3.5" ry="1.8"/>
+        <ellipse cx="170" cy="117" rx="3.5" ry="1.8"/>
+      </g>
+      <g fill="#fff">
+        <circle cx="77" cy="94" r="5.6"/><circle cx="85" cy="106" r="2.5"/>
+        <circle cx="149" cy="94" r="5.6"/><circle cx="157" cy="106" r="2.5"/>
+      </g>
+
+      <!-- 浅橙色的喙 -->
+      <path fill="#ff8730" stroke="#482536" stroke-width="5.5"
+            d="M99 112q2 23 18 23 15 0 18-23Z"/>
+      <path fill="url(#orange)" stroke="#482536" stroke-width="5.5"
+            d="M99 113q17-19 36 0-16 12-36 0Z"/>
+      <path stroke="#ffe47c" stroke-width="3.3" fill="none" d="M110 111l5-2"/>
+    </g>
+  </g>
+</svg>

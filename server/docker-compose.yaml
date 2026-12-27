@@ -1,0 +1,74 @@
+services:
+  # PostgreSQL Database
+  postgres:
+    image: postgres:15-alpine
+    container_name: zzbuddy-db
+    environment:
+      POSTGRES_USER: zzbuddy
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?Set DB_PASSWORD in server/.env}
+      POSTGRES_DB: zzbuddy
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./migrations/001_init.up.sql:/docker-entrypoint-initdb.d/001_init.sql:ro
+      - ./migrations/003_add_role_column.sql:/docker-entrypoint-initdb.d/003_role.sql:ro
+      - ./migrations/004_add_pet_image.sql:/docker-entrypoint-initdb.d/004_image.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U zzbuddy"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  # Redis Cache
+  redis:
+    image: redis:7-alpine
+    container_name: zzbuddy-redis
+    ports:
+      - "127.0.0.1:6379:6379"
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  # zzBuddy Server
+  server:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: zzbuddy-server
+    ports:
+      - "3001:3001"
+    volumes:
+      - uploads:/app/uploads
+    environment:
+      - DB_HOST=postgres
+      - DB_PORT=5432
+      - DB_USER=zzbuddy
+      - DB_PASSWORD=${DB_PASSWORD:?Set DB_PASSWORD in server/.env}
+      - DB_NAME=zzbuddy
+      - REDIS_HOST=redis
+      - REDIS_PORT=6379
+      - JWT_SECRET=${JWT_SECRET:-}
+      - CORS_ALLOWED_ORIGINS=${CORS_ALLOWED_ORIGINS:-*}
+      - OPENAI_ENABLED=${OPENAI_ENABLED:-false}
+      - OPENAI_API_KEY=${OPENAI_API_KEY:-}
+      - ANTHROPIC_ENABLED=${ANTHROPIC_ENABLED:-false}
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}
+      - DEEPSEEK_ENABLED=${DEEPSEEK_ENABLED:-false}
+      - DEEPSEEK_API_KEY=${DEEPSEEK_API_KEY:-}
+      - OLLAMA_BASE_URL=${OLLAMA_BASE_URL:-http://host.docker.internal:11434}
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  uploads:
+  postgres_data:
+  redis_data:

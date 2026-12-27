@@ -1,0 +1,18 @@
+{
+  "llm": {
+    "provider": "ollama",
+    "api_url": "http://localhost:11434",
+    "model": "qwen3:4b",
+    "api_key": ""
+  },
+  "pet": {
+    "name": "小布",
+    "species": "狐狸",
+    "personality": "活泼好奇"
+  },
+  "display": {
+    "always_on_top": true,
+    "transparency": true,
+    "pet_scale": 1.0
+  }
+}

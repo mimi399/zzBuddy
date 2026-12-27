@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="792" height="192" viewBox="0 0 396 96">
+  <defs>
+    <linearGradient id="dawn" x1="0%" y1="0%" x2="100%" y2="20%">
+      <stop stop-color="#fff6f5"/><stop offset=".42" stop-color="#ffeff2"/><stop offset=".73" stop-color="#ffdddf"/><stop offset="1" stop-color="#ffc4cf"/>
+    </linearGradient>
+    <linearGradient id="lake" x1="0%" y1="0%" x2="12%" y2="100%">
+      <stop stop-color="#9dc8d5"/><stop offset=".52" stop-color="#c9e4e6"/><stop offset="1" stop-color="#94c6d8"/>
+    </linearGradient>
+    <linearGradient id="bank" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop stop-color="#ffece9"/><stop offset=".62" stop-color="#d4ddb6"/><stop offset="1" stop-color="#91c1a8"/>
+    </linearGradient>
+    <linearGradient id="flowers" x1="0%" y1="0%" x2="10%" y2="100%">
+      <stop stop-color="#ffe5ea"/><stop offset=".5" stop-color="#ffa3c0"/><stop offset="1" stop-color="#ed7099"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 22Q0 0 22 0H374Q396 0 396 22V96H0Z" fill="url(#dawn)"/>
+  <circle cx="225" cy="38" r="20" fill="#ffebdb"/>
+  <circle cx="225" cy="38" r="15" fill="#ffbd99"/>
+  <path d="M187 33q2-4 7-4q5-10 14-3q7-2 10 5h14l4 2zM253 17h16q5-6 11-2q7-3 11 3h12l3 2h-53z" fill="#fff9f1"/>
+  <path d="M198 63Q210 56 225 51Q242 44 253 31L268 31Q282 48 310 55L343 71L203 74Z" fill="#c6b8d6"/>
+  <path d="M253 31Q260 29 268 31L282 44L272 40L273 44L265 39L260 46L257 40L247 47L248 41L237 46Z" fill="#fff9f6"/>
+  <path d="M164 88Q183 81 194 66Q205 54 218 56Q238 57 248 64Q277 50 301 55Q324 38 346 58L396 48V91H164Z" fill="#e8baca"/>
+  <path d="M191 75Q211 60 231 63Q244 64 251 67Q274 57 302 62Q328 45 364 58L396 56V75Z" fill="#b2c8bc"/>
+  <path d="M201 70Q225 67 250 69H362V96H201Z" fill="url(#lake)"/>
+  <path d="M236 84Q273 91 319 82L326 87Q274 95 236 86Z" fill="#a49fb9" opacity=".56"/>
+  <path d="M130 96Q175 79 218 78Q231 74 244 76Q260 77 257 82Q240 86 235 96Z" fill="url(#bank)"/>
+  <path d="M174 96Q195 87 214 89L232 86L247 89L231 96Z" fill="#a2c5a0"/>
+  <path d="M297 96Q303 88 321 83Q300 76 321 70Q361 63 396 62V96Z" fill="#79b49e"/>
+  <path d="M303 96Q317 86 341 84Q325 80 316 78Q333 70 360 69H396V96Z" fill="#aace9d"/>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <!-- Low blossoms lining the far bank. -->
+    <path d="M193 74q-1-7 7-8q0-8 9-8q5-8 14-3q6-3 10 5q12-2 11 6q8 0 8 6zM284 67q2-7 9-6q5-9 13-5q3-8 13-4q7-4 12 2l7 12z" fill="#f392aa"/>
+    <path d="M196 69q-2-5 6-5q-1-7 7-6q5-9 14-4q7-1 9 5q9-1 10 5q-4 4-10 1q-5 5-11 1q-6 5-12 1q-5 5-13 2M293 61q2-7 12-6q3-7 12-4q9-4 13 3q-4 6-12 3q-5 4-10 1q-7 6-15 3" fill="#ffc4d4"/>
+    <path d="M223 76q-4-6-4-12m0 4-5-4m6 6 7-5m90 7 1-15m0 8 7-5" fill="none" stroke="#a0606c" stroke-width="2"/>
+    <path d="M190 79q5-8 16-6q6-5 15-1q10-5 17 1q9-1 12 6z" fill="#88b69b"/>
+    <!-- Crimson lacquered arch and its rail. -->
+    <path d="M237 80Q279 49 324 79L320 84Q278 58 241 85Z" fill="#8f4555"/>
+    <path d="M237 79Q279 47 323 78" fill="none" stroke="#d34e55" stroke-width="3.8"/>
+    <path d="M239 77Q279 48 321 76" fill="none" stroke="#ffae78" stroke-width="1.4"/>
+    <path d="M242 75V66M252 69V60M265 65V56M279 63V54M293 64V56M306 69V60M318 75V66M241 68Q279 41 319 68" fill="none" stroke="#b54450" stroke-width="2.3"/>
+    <path d="M242 65h.1M252 59h.1M265 55h.1M279 53h.1M293 55h.1M306 59h.1M318 65h.1" stroke="#ffce72" stroke-width="3.2"/>
+    <path d="M257 76h10m18 0h5m-19 3h11m-29 5h12m-16 7h22m19-3h10m-24 5h5" stroke="#fffbf1" stroke-width="1.8"/>
+    <!-- Old cherry tree, its low branches and layered canopy. -->
+    <path d="M335 83C351 76 352 68 349 61Q342 55 329 53L314 44L332 49L324 39L340 51Q347 53 351 56Q357 48 356 34L363 39L362 54L377 45L388 31L382 48L368 56Q361 61 361 68Q363 79 375 83L356 80L348 84Z" fill="#794658"/>
+    <path d="M345 80Q361 69 354 58Q359 50 359 45M356 78L357 70" stroke="#ac686d" stroke-width="2.7" fill="none"/>
+    <path d="M396 24Q388 17 381 24Q372 10 358 21Q344 13 337 25Q322 15 313 31Q302 29 301 39Q286 41 295 51Q302 57 311 53Q319 62 330 53Q341 59 348 48Q355 53 364 48Q372 56 381 52Q390 61 396 54Z" fill="#db678e"/>
+    <path d="M396 22Q386 11 378 17Q366 4 354 13Q339 6 329 20Q308 14 307 31Q294 28 291 39Q283 45 293 50Q301 55 310 48Q321 55 328 48Q337 52 342 43Q357 49 366 40Q370 49 380 45Q386 55 396 48Z" fill="url(#flowers)"/>
+    <path d="M298 41q0-8 9-6q5-11 16-6q5-6 14-2q1 8-7 8q-1 6-11 4q-8 7-13 2q-3 3-8 0M342 29q1-9 13-8q5-7 12-2q8-4 11 4q4 7-6 8q-5 5-14 1q-9 6-16-3M369 43q3-8 11-7q7-8 16-1v7q-7 4-14 1q-7 5-13 0" fill="#ffd2de"/>
+    <path d="M310 43q-5-6 1-5q1-7 4-1q7-1 2 4q3 7-3 3q-6 5-4-1M332 38q-4-4 1-4q2-6 4-1q5 0 1 4q2 5-3 3q-5 3-3-2M378 47q-6-5 0-6q2-6 5-1q7 1 2 5q3 6-3 4q-5 4-4-2" fill="#fff4f1"/>
+    <path d="M346 45q-4-3 0-4q3-5 4 0q5 0 1 3q1 5-2 3q-5 3-3-2M318 52q-4-4 1-4q1-5 4-1q4 0 1 4q2 4-3 3q-4 2-3-2" fill="#fff4f1"/>
+    <path d="M313 41h.1m22-5h.1m46 8h.1M349 44h.1M321 51h.1" stroke="#ffb551" stroke-width="2.5"/>
+    <!-- Grassy edges, tiny flowers and drifting petals. -->
+    <path d="M315 96q6-12 20-7q4-10 15-6q8-11 18-3q4-8 14-6q6-8 14-6v28Z" fill="#579e88"/>
+    <path d="M353 96q5-9 15-7q3-9 10-7q5-9 13-6l5-3v23ZM154 96q10-7 20-6q10-8 21-3q10-4 15 9Z" fill="#f59eb4"/>
+    <path d="M159 94q6-6 14-5q10-9 17-4q11-2 13 4q-8 4-16 1q-7 5-15 2zM363 93q2-5 10-5q2-7 9-6q7-9 14-4v6q-6 5-10 3q-5 5-11 4q-6 5-12 2" fill="#ffcad4"/>
+    <path d="M215 91l-2-4m7 5 3-5m103-3-2-4m6 3 3-5m15 13 3-3m-9 3-2-3" stroke="#488b78" stroke-width="1.9"/>
+    <path d="M201 76h.2m8-2h.2m16 1h.2m92 15h.2m20-6h.2m17 1h.2m18-8h.2m13 10h.2m-66-41h.2m41-12h.2m-154 26h.2" stroke="#fff7ec" stroke-width="3.3"/>
+    <path d="M178 19q5-9 10-5q-5 7-10 5M211 12q7-5 8-1q-1 5-8 1M268 24q4-6 10-5q-2 7-10 5M275 87q4-5 10-2q-4 4-10 2M241 91q5-5 8-2q-3 4-8 2M331 66q4-7 9-5q-2 6-9 5M378 67q6-6 9-4q-1 5-9 4" fill="#f58cab"/>
+    <path d="M24 8q6-4 9 0q-4 4-9 0M11 88q7-7 12-3q-3 5-12 3M154 77q4-5 8-3q-2 5-8 3M189 51q4-8 9-5q-3 6-9 5M246 18q3-8 9-7q-1 5-9 7" fill="#ffc0d2"/>
+    <path d="M204 46q4-6 9-4q-3 5-9 4M282 39q6-7 10-4q-4 6-10 4M293 76q5-4 9-1q-5 3-9 1M361 62q6-6 8-3q-1 4-8 3" fill="#fff9f6"/>
+  </g>
+</svg>
