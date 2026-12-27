@@ -1,0 +1,43 @@
+services:
+  postgres:
+    ports: !reset []
+    restart: unless-stopped
+
+  redis:
+    ports: !reset []
+    restart: unless-stopped
+
+  server:
+    ports: !reset []
+    environment:
+      JWT_SECRET: ${JWT_SECRET:?Set a persistent JWT_SECRET in the deployment environment}
+      CORS_ALLOWED_ORIGINS: https://${PUBLIC_HOST:?Set PUBLIC_HOST to the public hostname}
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:3001/health"]
+      interval: 15s
+      timeout: 4s
+      retries: 5
+      start_period: 20s
+
+  web:
+    build:
+      context: ./web
+      dockerfile: Dockerfile
+    restart: unless-stopped
+
+  proxy:
+    image: caddy:2-alpine
+    environment:
+      PUBLIC_HOST: ${PUBLIC_HOST:?Set PUBLIC_HOST to the public hostname}
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - tls_data:/data
+      - caddy_config:/config
+    restart: unless-stopped
+
+volumes:
+  tls_data:
+  caddy_config:

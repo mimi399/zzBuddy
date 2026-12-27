@@ -22,6 +22,8 @@ godot --path desktop
 
 [开发指南](DEVELOPMENT.md)包含桌面调试、动作测试和 Windows 打包方法，也可阅读 [PDF 版](output/pdf/zzBuddy-development.pdf)。部署服务端和 Web 客户端请参阅[后端启动说明](server/README.md)及[前端启动说明](server/web/README.md)。版本变化见[更新日志](CHANGELOG.md)。
 
+单台 Linux 主机的 HTTPS 部署见[线上部署说明](server/deploy/README.md)。
+
 ## 许可证
 
 本项目采用 [MIT 许可证](LICENSE)。
